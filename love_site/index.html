@@ -1,0 +1,328 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我们的恋爱纪念册</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">💕 我们的故事</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">首页</a></li>
+                <li><a href="#photos" class="nav-link">照片墙</a></li>
+                <li><a href="#map" class="nav-link">旅游地图</a></li>
+                <li><a href="#anniversary" class="nav-link">纪念日</a></li>
+                <li><a href="#messages" class="nav-link">留言墙</a></li>
+                <li><a href="#calendar" class="nav-link">日历</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页 Hero 区域 -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">我们的恋爱纪念册</h1>
+                <p class="hero-subtitle">记录每一个温柔瞬间，珍藏每一份美好回忆</p>
+                <div class="love-counter">
+                    <div class="counter-label">我们在一起已经</div>
+                    <div class="counter-number" id="daysCounter">0</div>
+                    <div class="counter-unit">天</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 照片墙板块 -->
+    <section id="photos" class="section photos-section">
+        <div class="container">
+            <h2 class="section-title">照片墙</h2>
+            <p class="section-subtitle">那些定格的美好时光</p>
+            
+            <div class="photo-grid" id="photoGrid">
+                <!-- 照片卡片将通过 JavaScript 动态加载 -->
+                <div class="photo-card">
+                    <div class="photo-image">
+                        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&h=500&fit=crop" alt="回忆照片">
+                    </div>
+                    <div class="photo-info">
+                        <div class="photo-date">2024.02.14</div>
+                        <div class="photo-desc">我们的第一次约会</div>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="photo-image">
+                        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=400&h=500&fit=crop" alt="回忆照片">
+                    </div>
+                    <div class="photo-info">
+                        <div class="photo-date">2024.05.20</div>
+                        <div class="photo-desc">海边的浪漫时光</div>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="photo-image">
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=400&h=500&fit=crop" alt="回忆照片">
+                    </div>
+                    <div class="photo-info">
+                        <div class="photo-date">2024.08.15</div>
+                        <div class="photo-desc">一起看日落</div>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="photo-image">
+                        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=400&h=500&fit=crop" alt="回忆照片">
+                    </div>
+                    <div class="photo-info">
+                        <div class="photo-date">2024.10.10</div>
+                        <div class="photo-desc">秋天的童话</div>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="photo-image">
+                        <img src="https://images.unsplash.com/photo-1512790182412-b19e6d62bc39?w=400&h=500&fit=crop" alt="回忆照片">
+                    </div>
+                    <div class="photo-info">
+                        <div class="photo-date">2024.12.25</div>
+                        <div class="photo-desc">浪漫的圣诞节</div>
+                    </div>
+                </div>
+                
+                <div class="photo-card">
+                    <div class="photo-image">
+                        <img src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=400&h=500&fit=crop" alt="回忆照片">
+                    </div>
+                    <div class="photo-info">
+                        <div class="photo-date">2025.01.01</div>
+                        <div class="photo-desc">新年的第一天</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 旅游地图板块 -->
+    <section id="map" class="section map-section">
+        <div class="container">
+            <h2 class="section-title">旅游地图</h2>
+            <p class="section-subtitle">我们一起走过的地方</p>
+            
+            <div class="map-container">
+                <div class="map-wrapper">
+                    <!-- 地图将嵌入在这里 -->
+                    <div id="travelMap" class="travel-map">
+                        <div class="map-placeholder">
+                            <p>📍 地图加载中...</p>
+                            <p class="map-hint">可以在这里嵌入 Google My Maps</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="travel-cards">
+                    <div class="travel-card">
+                        <div class="travel-icon">❤️</div>
+                        <h3 class="travel-city">北京</h3>
+                        <div class="travel-date">2024.03.15 - 2024.03.18</div>
+                        <p class="travel-desc">在长城上许下永恒的誓言，一起漫步在故宫的红墙下。</p>
+                        <div class="travel-images">
+                            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=200&h=150&fit=crop" alt="北京">
+                        </div>
+                    </div>
+                    
+                    <div class="travel-card">
+                        <div class="travel-icon">❤️</div>
+                        <h3 class="travel-city">上海</h3>
+                        <div class="travel-date">2024.06.20 - 2024.06.23</div>
+                        <p class="travel-desc">外滩的夜景，迪士尼的童话，每一刻都充满了惊喜。</p>
+                        <div class="travel-images">
+                            <img src="https://images.unsplash.com/photo-1537981496517-e63db0e04e42?w=200&h=150&fit=crop" alt="上海">
+                        </div>
+                    </div>
+                    
+                    <div class="travel-card">
+                        <div class="travel-icon">❤️</div>
+                        <h3 class="travel-city">三亚</h3>
+                        <div class="travel-date">2024.09.10 - 2024.09.15</div>
+                        <p class="travel-desc">碧海蓝天，细沙白浪，我们在海边许下了关于未来的约定。</p>
+                        <div class="travel-images">
+                            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=200&h=150&fit=crop" alt="三亚">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 纪念日板块 -->
+    <section id="anniversary" class="section anniversary-section">
+        <div class="container">
+            <h2 class="section-title">纪念日</h2>
+            <p class="section-subtitle">那些值得铭记的时刻</p>
+            
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">2024.02.14</div>
+                        <h3 class="timeline-title">第一次见面</h3>
+                        <p class="timeline-desc">在咖啡馆的那个午后，阳光正好，你微笑的样子深深印在了我心里。</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">2024.03.01</div>
+                        <h3 class="timeline-title">在一起纪念日</h3>
+                        <p class="timeline-desc">你说"我愿意"的那一刻，整个世界都变得明亮起来。</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">2024.05.01</div>
+                        <h3 class="timeline-title">第一次旅行</h3>
+                        <p class="timeline-desc">我们一起出发，去看更大的世界，也更了解彼此。</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">2025.03.01</div>
+                        <h3 class="timeline-title">一周年纪念日</h3>
+                        <p class="timeline-desc">365天的陪伴与成长，未来还有更多个365天在等着我们。</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">持续更新中...</div>
+                        <h3 class="timeline-title">更多美好</h3>
+                        <p class="timeline-desc">我们的故事还在继续，期待每一个新的纪念日。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 留言墙板块 -->
+    <section id="messages" class="section messages-section">
+        <div class="container">
+            <h2 class="section-title">留言墙</h2>
+            <p class="section-subtitle">留下你的祝福与回忆</p>
+            
+            <div class="message-form-container">
+                <div class="message-form-card">
+                    <form id="messageForm" class="message-form">
+                        <div class="form-group">
+                            <label for="messageName">昵称</label>
+                            <input type="text" id="messageName" required placeholder="请输入你的昵称">
+                        </div>
+                        <div class="form-group">
+                            <label for="messageContent">留言</label>
+                            <textarea id="messageContent" required placeholder="写下你想说的话..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">发送留言</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="messages-grid" id="messagesGrid">
+                <div class="message-card" style="background: linear-gradient(135deg, #ffeef8 0%, #ffe5f1 100%);">
+                    <div class="message-header">
+                        <span class="message-name">小明</span>
+                        <span class="message-date">2024.12.20</span>
+                    </div>
+                    <p class="message-content">祝你们永远幸福，白头偕老！💕</p>
+                </div>
+                
+                <div class="message-card" style="background: linear-gradient(135deg, #f5f0ff 0%, #ede7ff 100%);">
+                    <div class="message-header">
+                        <span class="message-name">小红</span>
+                        <span class="message-date">2024.12.21</span>
+                    </div>
+                    <p class="message-content">好羡慕你们的爱情，愿你们一直这么甜蜜下去～</p>
+                </div>
+                
+                <div class="message-card" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);">
+                    <div class="message-header">
+                        <span class="message-name">闺蜜团</span>
+                        <span class="message-date">2024.12.22</span>
+                    </div>
+                    <p class="message-content">看到你们这么幸福，我们也很开心！加油！❤️</p>
+                </div>
+                
+                <div class="message-card" style="background: linear-gradient(135deg, #fffbf0 0%, #fff5e1 100%);">
+                    <div class="message-header">
+                        <span class="message-name">大壮</span>
+                        <span class="message-date">2024.12.23</span>
+                    </div>
+                    <p class="message-content">兄弟，找到真爱了！祝福你们！🎉</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 日历板块 -->
+    <section id="calendar" class="section calendar-section">
+        <div class="container">
+            <h2 class="section-title">日历</h2>
+            <p class="section-subtitle">记录我们的重要日子</p>
+            
+            <div class="calendar-legend">
+                <div class="legend-item">
+                    <span class="legend-dot" style="background: #ff9ec5;"></span>
+                    <span>纪念日</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-dot" style="background: #b794f6;"></span>
+                    <span>旅行</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-dot" style="background: #ffd966;"></span>
+                    <span>特别日子</span>
+                </div>
+            </div>
+            
+            <div class="calendar-container">
+                <div class="calendar-wrapper">
+                    <!-- 这里可以嵌入 Google Calendar -->
+                    <div class="calendar-placeholder">
+                        <p>📅 日历加载中...</p>
+                        <p class="calendar-hint">可以在这里嵌入 Google Calendar</p>
+                        <p class="calendar-embed-guide">嵌入方式：在 Google Calendar 中点击"设置和共享" → "集成日历" → 复制嵌入代码</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">💕 用心记录每一个和你在一起的日子 💕</p>
+            <p class="footer-copyright">© 2024-2026 我们的恋爱纪念册 | Made with Love</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
